@@ -47,7 +47,7 @@ export async function fetchJson<T>(
       }
     }
 
-    await wait(backoffMs * 2 ** attempt, options.signal);
+    await wait(backoffMs * 2 ** attempt, options.signal ?? undefined);
   }
 
   throw new Error("Retry limit reached");
