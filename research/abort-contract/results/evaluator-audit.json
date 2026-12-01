@@ -1,0 +1,32 @@
+{
+  "recorded": "2026-12-01",
+  "observedRepositoryHead": "b17ab1d358615dc37e6cd0bf37492fc40fcd47f0",
+  "purpose": "Audit the original source-pattern evaluator against an executable oracle.",
+  "cases": [
+    {
+      "id": "canonical",
+      "simulatedPassed": 5,
+      "executedPassed": 5,
+      "interpretation": "Negative control agrees."
+    },
+    {
+      "id": "reference",
+      "simulatedPassed": 6,
+      "executedPassed": 6,
+      "interpretation": "Positive control agrees for the six advertised checks."
+    },
+    {
+      "id": "renamed-reject",
+      "simulatedPassed": 5,
+      "executedPassed": 6,
+      "interpretation": "False failure caused by representation sensitivity."
+    },
+    {
+      "id": "wrong-error",
+      "simulatedPassed": 6,
+      "executedPassed": 5,
+      "interpretation": "False success despite violating the AbortError contract."
+    }
+  ],
+  "scope": "Four purposively selected cases establish possible failure modes, not an error rate."
+}
