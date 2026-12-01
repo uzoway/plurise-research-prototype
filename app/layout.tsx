@@ -7,9 +7,9 @@ const geistSans = Geist({ variable: "--font-geist-sans", subsets: ["latin"], dis
 const geistMono = Geist_Mono({ variable: "--font-geist-mono", subsets: ["latin"], display: "swap" });
 
 export const metadata: Metadata = {
-  title: "PLURISE — Research prototype",
+  title: "PLURISE — Evidence-linking research prototype",
   description:
-    "An exploratory research prototype: the same AI patch, either proposed to the developer or applied by an agent, with a local behavioural trace.",
+    "A reproducible frontend cancellation pilot and exploratory instrument for studying how developers verify AI-assisted code.",
 };
 
 export const viewport: Viewport = {
