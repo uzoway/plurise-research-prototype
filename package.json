@@ -14,7 +14,8 @@
     "start": "next start",
     "lint": "eslint",
     "typecheck": "next typegen && tsc --noEmit",
-    "test": "node --test tests/*.test.ts"
+    "test": "node --test tests/*.test.ts research/abort-contract/*.test.mjs",
+    "pilot": "node research/abort-contract/run-pilot.mjs"
   },
   "dependencies": {
     "lucide-react": "1.32.0",
